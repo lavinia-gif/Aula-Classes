@@ -16,7 +16,7 @@ class carro {
     public ligar(): void {
         console.log(`o carro ${this.modelo} está ligado.`)
     }
-    public desligar(): void {
+    public acelerar(velocidade:number): void {
         console.log(`o carro ${this.modelo} está desligado.`)
     }   
     
