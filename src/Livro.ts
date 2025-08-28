@@ -15,11 +15,11 @@ class Livro{
     }
 
     public ler(paginaslidas:number):void{
-        console.log(`o Livro ${this.titulo} do autor ${this.autor} está sendo lido e já forma lidos ${this.paginas}.`);
+        console.log(`o Livro ${this.titulo} do autor ${this.autor} está sendo lido .`);
     }
 
     public terminar ():void{
-        console.log(`o livro ${this.titulo} do autor ${this.autor} foi terminadi de ler.`);
+        console.log(`o livro ${this.titulo} do autor ${this.autor} foi terminado de ler.`);
     }
 }
 export default Livro;

@@ -13,11 +13,16 @@ class carro {
 
     }
 
-    public ligar(): void {
-        console.log(`o carro ${this.modelo} está ligado.`)
+    public ligar(): boolean {
+        const numeroAleatorio = Math.random();
+        if (numeroAleatorio >= 0.5) {
+            return true;
+        }else{
+            return false;
+        }
     }
     public acelerar(velocidade:number): void {
-        console.log(`o carro ${this.modelo} está desligado.`)
+        console.log(`o carro ${this.modelo} está acelerando.`)
     }   
     
 }

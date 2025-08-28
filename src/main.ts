@@ -22,8 +22,21 @@ aluno2.entregarAtividade();
  livro1.ler(45);
  Livro2.ler(100);
 
-    let carro1 = new carro("vermelho","ferrari",2020);  
-    let carro2 = new carro("preto","lamborghini",2021);
-    carro1.ligar();
-    carro2.desligar();
-  
+    let carro1 = new carro("ferrari","vermelho",2020);  
+    let carro2 = new carro("lamborghini","preto",2021);
+
+    let ligado1:boolean = carro1.ligar();
+    let ligado2:boolean = carro2.ligar();
+      if(ligado1){
+         carro1.acelerar (200);
+      }
+      else{
+        console.log("o carro não ligou");
+      }
+    
+      if(ligado2){
+        carro2.acelerar (250);   
+       }
+         else{
+            console.log("o carro não ligou");
+         }
